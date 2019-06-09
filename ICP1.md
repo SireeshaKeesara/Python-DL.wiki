@@ -18,7 +18,7 @@ But in Python 3 we don't have to worry about this it gives 1.4 even if we give i
 ## Take two numbers from user and perform arithmetic operations on them.
 ### Code:
 
-[](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp1/screenshots/2.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp1/screenshots/2.PNG)
 
 ### Output:
 
