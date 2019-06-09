@@ -6,3 +6,9 @@ Division operator in Python 2 operator gives correct output only if we provide f
 Example: 7/5 give 1 not 1.4 in Python 2.
          If we need to get correct answer we should provide 7.0/5.0 which give 1.4
 But in Python 3 we don't have to worry about this it gives 1.4 even if we give integer values.
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp1/screenshots/icp1-reverse.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp1/screenshots/icp1-operations.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp1/screenshots/icp1-replace.PNG)
