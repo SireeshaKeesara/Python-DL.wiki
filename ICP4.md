@@ -10,6 +10,8 @@
 1. Import libraries.
 2. Read glass.csv file using pandas library (pd.read_csv). 
 3. Find correlation using grouping by 'Sex' and finding mean and sorting.
+### Code
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp4/screenshots/1code.PNG)
 ### Output:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp4/screenshots/1.PNG)
 
@@ -22,6 +24,8 @@
 6. Create a naive bayes model using GaussianNB().
 7. Train the model using fit() method 
 8. Test the model accuracy.
+### Code
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp4/screenshots/naivecode.PNG)
 ### Output:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp4/screenshots/naive.PNG)
 
@@ -34,6 +38,8 @@
 6. Create a SVM model using LinearSVC().
 7. Train the model using fit() method 
 8. Test the model accuracy.
+### Code
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp4/screenshots/svmcode.PNG)
 ### Output:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp4/screenshots/svm.PNG)
 
@@ -46,5 +52,7 @@
 6. Create a SVM model with RBF kernel.
 7. Train the model using fit() method 
 8. Test the model accuracy.
+### Code
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp4/screenshots/rbfcode.PNG)
 ### Output:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp4/screenshots/rbf.PNG)
