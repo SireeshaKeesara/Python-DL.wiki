@@ -5,6 +5,8 @@
  * for this task you need to plot GaurageArea field and SalePrice in scatter plot, then check which numbers are anomalies.
  * Create Multiple Regression for the “wine quality” dataset. In this data set “quality” is the target label.Evaluate the 
    model using RMSE and R2 score.
+ * You need to delete the null values in the data set.
+ * You need to find the top 3 most correlated features to the target label(quality).
 
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp5/screenshots/1code.PNG)
 
