@@ -28,10 +28,20 @@
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp5/screenshots/2.PNG)
 
 ## Multiple Regression
+ * Imported the required libraries.
+ * Created a data frame with the dataset winequality_red.csv
+ * Find the top 3 correlated features with the target
+ * Check for the null values in the dataset and remove it from the data set
+ * Divided the dataset into the dependent variable and independent variables
+ * Divide the data set into X_train, X_test, y_train, and y_test with the 33% test data and 67% train data.
+ * Initialize the linear model. Fit the train data to the model.
+ * calculate the R^2 and RSME score for the model.
 
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp5/screenshots/2code.PNG)
 
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp5/screenshots/2code2.PNG)
+
+## RMSE and R2 score
 
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp5/screenshots/multiple_regression.PNG)
 
