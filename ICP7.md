@@ -13,4 +13,27 @@
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp7/screenshots/1.code.PNG)
 
 ## Output
+
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp7/screenshots/1.PNG)
+
+## Source Code
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp7/screenshots/nlp.code1.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp7/screenshots/nlp.code2.PNG)
+
+## Output
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp7/screenshots/nlp.output1.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp7/screenshots/nlp.output2.PNG)
+
+## Source Code
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp7/screenshots/4.code.PNG)
+
+## Output
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp7/screenshots/4.PNG)
+
+
