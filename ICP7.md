@@ -22,7 +22,7 @@
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp7/screenshots/1.PNG)
 
 ## Source Code
- NLP Techniques on input.txt
+ Apply NLP Techniques on input.txt
 
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/icp7/screenshots/nlp.code1.PNG)
 
