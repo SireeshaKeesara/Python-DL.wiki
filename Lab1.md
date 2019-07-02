@@ -55,10 +55,12 @@
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k-means.code3.PNG)
 
 ### Output:
+### Elbow Graph
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k-means.1.PNG)
-
+### Clustering(K=2)
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k%3D2.PNG)
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k-means.output.PNG)
+### Score before PCA
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k-means-nopca.PNG)
 ### Score after PCA(K = 2)
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k%3D2.score.PNG)
