@@ -33,6 +33,17 @@
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/1.code.PNG)
 ### Output:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/1.PNG)
+## Find longest substrings
+### Algorithm
+* get the input string from the user and store it in a variable.
+* for a character in the input string
+* add character to the map if there is no existing key as a character in map or else increase the value.
+* find the highest value in the hashmap.
+* add the highest value to answer list.
+### Source Code
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/101.PNG)
+### Output
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/102.PNG)
 ## Inheritance
  * Created Five Classes Flight, Person, Passenger, Employee and Ticket.
  * Person Class is inherited from Flight and Passenger class and Employee Classes are inherited from Person.
@@ -50,6 +61,16 @@
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.4.PNG)
 ### Output:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inherit.PNG)
+## Multiple Regression
+### Algorithm
+*
+*
+*
+*
+*
+*
+
+
 ## K-Means
 ### Source Code:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k-means.code1.PNG)
