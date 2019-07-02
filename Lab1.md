@@ -20,8 +20,16 @@
     applying clustering clean the data set with the EDA learned in the class)
 ## To convert List of tuples into sorted dictionary.
 ### Source Code:
+ * Take list of tuples as input.
+ * Initialize a defaultdict which accepts list as a function.
+ * loop though each item in the list.
+ * If the key value is already present in the dictionary append the current value to that key.
+ * If not then add the new key value pair to the dictionary.
+ * Sort the dictionary and print it.
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/1.code.PNG)
+
 ### Output:
+
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/1.PNG)
 ## Inheritance
 ### Source Code:
