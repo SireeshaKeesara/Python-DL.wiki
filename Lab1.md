@@ -18,11 +18,24 @@
    Report which K is the best using the elbow method.
    Evaluate with silhouette score or other scores relevant for unsupervised approaches (before                      
     applying clustering clean the data set with the EDA learned in the class)
-## Source Code:
-To convert List of tuples into sorted dictionary.
+## To convert List of tuples into sorted dictionary.
+### Source Code:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/1.code.PNG)
-## Output:
+### Output:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/1.output.PNG)
+
+## Inheritance
+### Source Code:
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.1.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.2.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.3.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.4.PNG)
+### Output:
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/3.output.PNG)
+
 
 
 
