@@ -27,26 +27,22 @@
  * If not then add the new key value pair to the dictionary.
  * Sort the dictionary and print it.
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/1.code.PNG)
-
 ### Output:
-
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/1.PNG)
-
 ## Inheritance
  * Created Five Classes Flight, Person, Passenger, Employee and Ticket.
  * Person Class is inherited from Flight and Passenger class and Employee Classes are inherited from Person.
  * Created instances for Flight , Passenger, Employee and Ticket.
 ### Source Code:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.1.PNG)
- 
+* Function get_tavel_details_employee inherited from Person Class to display the travel details of the Employee in 
+  Employee Class
 * Passenger Class inherited from Person(Inherited from Flight class - Multiple Inheritance). 
 * In the Passenger class function get_travel_details_passenger used to display the details of the passenger.
 * get_travelling_details to display the passengers in a particular Flight.
-
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.2.PNG)
-
+* Function get_boarding_pass is inherited from passenger class to display the ticket details of the passenger.
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.3.PNG)
-
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.4.PNG)
 ### Output:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inherit.PNG)
