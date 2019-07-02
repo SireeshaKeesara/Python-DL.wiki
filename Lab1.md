@@ -7,3 +7,14 @@
 ### Class Id : 3
 
 ## Objectives
+ * Take a list of tuples as follows:
+     [( ‘John’, (‘Physics’, 80)) , (‘ Daniel’, (‘Science’, 90)), (‘John’, (‘Science’, 95)), (‘Mark’,(‘Maths’, 100)), 
+     (‘Daniel’, (’History’, 75)), (‘Mark’, (‘Social’, 95))]
+   Create a dictionary with keys as names and values as list of (subjects, marks)in sorted order.
+ * Airline Booking Reservation System (e.g. classes Flight, Person, Employee, Passenger etc.)
+   Inheritance at least once.Should have one super call. Use at least one private data member in your code.Create 
+   instances of all classes and show the relationship between them.
+ * Apply K-means on the dataset(College.csv) and visualize the clusters using matplotlib or seaborn. 
+   Report which K is the best using the elbow method.
+   Evaluate with silhouette score or other scores relevant for unsupervised approaches (before                      
+    applying clustering clean the data set with the EDA learned in the class)
