@@ -62,7 +62,7 @@
 ### Output:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inherit.PNG)
 ## Multiple Regression
-### Algorithm
+### Output and Algorithm
 * load dataset using read_csv function from pandas library
 * print dataset head<br>
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/103.PNG)
@@ -102,6 +102,36 @@
 * train model
 * model accuracy
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/118.PNG)
+## Classification Algorithms
+### Output and Algorithm
+* import libraries
+* read csv using pandas<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/119.PNG)
+* dataframe shape<br>
+(7043, 21)
+* dataset datatypes<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/120.PNG)
+* select only object data type
+* find whether any feature has null values
+* encode the features which is having multivariate variables<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/121.PNG)
+* visualize data
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/122.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/123.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/124.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/125.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/126.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/127.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/128.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/129.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/130.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/131.PNG)
+* KNN<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/132.PNG)
+* Support Vector Machine<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/133.PNG)
+* GaussianNB<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/134.PNG)
 ## K-Means
 ### Source Code:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k-means.code1.PNG)
