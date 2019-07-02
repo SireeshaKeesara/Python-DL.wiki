@@ -58,15 +58,11 @@
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k-means.1.PNG)
 
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k%3D2.PNG)
-
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k-means.output.PNG)
-
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k-means-nopca.PNG)
-### K = 2
+### Score after PCA(K = 2)
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k%3D2.score.PNG)
-
-### K = 3
-
+### Score after PCA(K = 3)
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k%3D3.PNG)
 
 As the score is decreased with k = 3 from 55 to 54 % and when k =2 its increased fro 55 to 59 %.
