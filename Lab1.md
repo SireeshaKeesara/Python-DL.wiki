@@ -11,9 +11,13 @@
      [( ‘John’, (‘Physics’, 80)) , (‘ Daniel’, (‘Science’, 90)), (‘John’, (‘Science’, 95)), (‘Mark’,(‘Maths’, 100)), 
      (‘Daniel’, (’History’, 75)), (‘Mark’, (‘Social’, 95))]
    Create a dictionary with keys as names and values as list of (subjects, marks)in sorted order.
+* Given a string, find the longest substrings without repeating characters along with the length as a tuple <br>Input: "pwwkew"
+<br>Output: (wke,3), (kew,3)
  * Airline Booking Reservation System (e.g. classes Flight, Person, Employee, Passenger etc.)
    Inheritance at least once.Should have one super call. Use at least one private data member in your code.Create 
    instances of all classes and show the relationship between them.
+* Create Multiple Regression by choosing a dataset of your choice (again before evaluating, clean the data set with the EDA learned in the class). Evaluate the model using RMSE and R2 and also report if you saw any improvement before and after the EDA.
+*  Pick any dataset from the dataset sheet in the class sheet or online which includes both numeric and non-numeric features <br>a. Perform exploratory data analysis on the data set (like Handling null values, removing the features not correlated to the target class, encoding the categorical features, ...) <br>b. Apply the three classification algorithms Naïve Baye’s, SVM and KNN on the chosen data set and report which classifier gives a better result. 
  * Apply K-means on the dataset(College.csv) and visualize the clusters using matplotlib or seaborn. 
    Report which K is the best using the elbow method.
    Evaluate with silhouette score or other scores relevant for unsupervised approaches (before                      
