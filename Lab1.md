@@ -83,20 +83,19 @@
 * print dataset head<br>
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/108.PNG)
 * plot the histogram<br>
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/109.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/109.png)
 * find correlation between all the features
 * do pairplot on the features<br>
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/110.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/110.png)
 * find correlation<br>
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/112.PNG)
 * remove columns with negative correlation
 * visualize the features
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/113.PNG)
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/114.PNG)
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/112.PNG)
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/115.PNG)
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/116.PNG)
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/117.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/113.png)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/114.png)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/115.png)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/116.png)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/117.png)
 * create traget dataframe
 * split dataframe to train and test
 * train model
@@ -116,16 +115,16 @@
 * encode the features which is having multivariate variables<br>
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/121.PNG)
 * visualize data
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/122.PNG)
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/123.PNG)
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/124.PNG)
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/125.PNG)
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/126.PNG)
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/127.PNG)
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/128.PNG)
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/129.PNG)
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/130.PNG)
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/131.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/122.png)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/123.png)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/124.png)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/125.png)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/126.png)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/127.png)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/128.png)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/129.png)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/130.png)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/131.png)
 * KNN<br>
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/132.PNG)
 * Support Vector Machine<br>
