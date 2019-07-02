@@ -34,6 +34,18 @@
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.4.PNG)
 ### Output:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inherit.PNG)
+## K-Means
+### Source Code:
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k-means.code1.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k-means.code2.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k-means.code3.PNG)
+
+### Output:
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k-means.1.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k%3D2.PNG)
 
 
 
