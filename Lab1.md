@@ -38,6 +38,10 @@
  * Created instances for Flight , Passenger, Employee and Ticket.
 ### Source Code:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.1.PNG)
+ 
+* Passenger Class inherited from Person(Inherited from Flight class - Multiple Inheritance). 
+* In the Passenger class function get_travel_details_passenger used to display the details of the passenger.
+* get_travelling_details to display the passengers in a particular Flight.
 
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.2.PNG)
 
