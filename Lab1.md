@@ -63,14 +63,45 @@
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inherit.PNG)
 ## Multiple Regression
 ### Algorithm
-*
-*
-*
-*
-*
-*
-
-
+* load dataset using read_csv function from pandas library
+* print dataset head<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/103.PNG)
+* to see shape of the college dataset<br>
+(777, 19)
+* to see datatypes of the columns in the dataset<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/104.PNG)
+* drop columns having datatypes as object and target
+* print dataset head<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/105.PNG)
+* to see shape of the college dataset<br>
+(777, 16)
+* to see datatypes of the columns in the dataset<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/106.PNG)
+* count number of null in the dataset
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/107.PNG)
+* change the values in the columns with respect to mean and standard deviation
+* print dataset head<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/108.PNG)
+* plot the histogram<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/109.PNG)
+* find correlation between all the features
+* do pairplot on the features<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/110.PNG)
+* find correlation<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/112.PNG)
+* remove columns with negative correlation
+* visualize the features
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/113.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/114.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/112.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/115.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/116.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/117.PNG)
+* create traget dataframe
+* split dataframe to train and test
+* train model
+* model accuracy
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/118.PNG)
 ## K-Means
 ### Source Code:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/k-means.code1.PNG)
