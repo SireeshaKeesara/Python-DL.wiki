@@ -31,7 +31,11 @@
 ### Output:
 
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/1.PNG)
+
 ## Inheritance
+ * Created Five Classes Flight, Person, Passenger, Employee and Ticket.
+ * Person Class is inherited from Flight and Passenger class and Employee Classes are inherited from Person.
+ * Created instances for Flight , Passenger, Employee and Ticket.
 ### Source Code:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.1.PNG)
 
