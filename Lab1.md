@@ -22,8 +22,7 @@
 ### Source Code:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/1.code.PNG)
 ### Output:
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/1.output.PNG)
-
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/1.PNG)
 ## Inheritance
 ### Source Code:
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.1.PNG)
@@ -34,7 +33,7 @@
 
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inheritance.4.PNG)
 ### Output:
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/3.output.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab1/screenshots/inherit.PNG)
 
 
 
