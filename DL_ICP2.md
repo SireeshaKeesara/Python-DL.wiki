@@ -21,15 +21,14 @@
 ## Output
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp2/screenshots/accuracyplot.PNG)
 ## Plot loss using history object. 
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp2/screenshots/loss.plot.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp2/screenshots/source3.PNG)
 ## Output
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp2/screenshots/source4.PNG)
- 
- * From epoch 2 loss in test data is more compared to train data, so the model is overfitting
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp2/screenshots/loss.plot.PNG)
+* From epoch 2 loss in test data is more compared to train data, so the model is overfitting
 ## Plotting one of the images in test data
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp2/screenshots/source4.PNG)
 ## Output
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp2/screenshots/3.PNG)
- 
 * Checking the prediction by inferencing.
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp2/screenshots/predict.PNG)
 ## Changing the hidden layers
