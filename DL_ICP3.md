@@ -15,7 +15,8 @@
 * For the sentiment analysis there will only be 3 possible outputs either positive, neutral or negative but in the source 
   code it is given that 5 neurons in the output layer.
 ## Changes made to source code
-![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp3/ScreenShots/source1.PNG)
+ * Given input_dim as 2470 and output neurons as 3 and activation fuction in the output layer as softmax.
+ ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp3/ScreenShots/source1.PNG)
 ## Output
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp3/ScreenShots/1output.PNG)
 ## Accuracy plot using history object
