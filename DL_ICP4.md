@@ -46,4 +46,7 @@
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp4/Screenshots/1.1.source.PNG)
 ## Output
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp4/Screenshots/1.1.o.PNG)
+## Visualizations of loss and accuracy using tensor board
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp4/Screenshots/tb.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp4/Screenshots/tb.1.PNG)
 
