@@ -15,12 +15,14 @@
  ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp5/screenshots/1.png)
 ## Output
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp5/screenshots/1.o.PNG)
+* Model predicts that the text given is positive.
 ## GridSearchCV on source code
  * Grid search is a model hyper parameter  optimization technique.
  * It tune the hyper parameters  of deep learning  models.
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp5/screenshots/2.png)
 ## Output
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp5/screenshots/2.o.PNG)
+* Applying GridsearchCV technique tells the best fit is at epoch 2. 
 ## Text Classification on spam data set
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp5/screenshots/3.PNG)
 ## Output
