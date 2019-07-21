@@ -46,6 +46,7 @@
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp4/Screenshots/1.1.source.PNG)
 ## Output
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp4/Screenshots/1.1.o.PNG)
+* The performance is decreased from 64.22% to 52.75% after adding more Convolution and max pooling layers.
 ## Visualizations of loss and accuracy using tensor board
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp4/Screenshots/tb.PNG)
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/DL-icp4/Screenshots/tb.1.PNG)
