@@ -17,3 +17,37 @@
  * Compare the results of CNN and LSTM models, for the text classification and describe, which model is best for the text 
    classification based on results.
  * To implement the image classification with CNN model.
+## Linear Regression
+ * Import Sequential model, KerasRegressor from keras library for creating the model and evaluating the model.
+ * Import cross_val_score, KFold from sklearn.
+ * Read the CSV file.
+ * split the data into input (X) and output (Y) attributes.
+ * Create a model.
+ * No activation function is used for the output layer because it is a linear regression problem and we are interested in 
+   predicting numerical values directly without transform.
+ * Give the mean_squared_error as the loss function. 
+ * Create an instance of KerasRegressor and pass it along to the model.fit()
+ * Evaluate the model.
+ * Plot the loss and graph in TensorBoard.
+ * Change the hyper parameters and see how performance changes.
+ 
+## Source code
+
+## Output
+
+## Logistic Regression
+ * Read the CSV file.
+ * split the data into input (X) and output (Y) attributes.
+ * Further divide the data into test and train.
+ * Create a model.
+ * Output layer activation function sigmoid suits best for Logistic regression. 
+ * Give the binary_crossentropy as the loss function. 
+ * Run the model on train data.
+ * Evaluate the model on test data.
+ * Plot the loss and graph in TensorBoard.
+ * Change the hyper parameters and see how performance changes.
+## Source code
+
+## Output
+
+ 
