@@ -135,4 +135,18 @@ Create a Sequential model in which sequential model can add several layers to th
 Add LSTM Layer.<br>
 Add several layers like Embedding with and SpatialDropout1D.<br>
 ## Question - 5
+
 ## Question - 6
+### Import Libraries<br>
+numpy - to perform operations on large and multi-dimensional arrays.<br>
+keras - for doing operations on deep learning.<br>
+### Import dataset<br>
+Import dataset using .load_data() function.<br>
+### Nomalize datapoints<br>
+Change the datatype of the datapoints to 'float32'.
+Divide the datapoints by 255 to normalize.<br>
+### Do onehot encoding: <br>
+Do onehot encoding to change the target variable to categorical variable.<br>
+### Create LSTM model
+### Fit the model
+### Print Accuracy
