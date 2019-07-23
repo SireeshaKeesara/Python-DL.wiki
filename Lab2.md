@@ -156,8 +156,14 @@ Find the accuracy using model.evaluate()<br>
 Create a Sequential model in which sequential model can add several layers to the model.<br>
 Add LSTM Layer.<br>
 Add several layers like Embedding with and SpatialDropout1D.<br>
-## Question - 5
-
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-4/c1.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-4/o1.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-4/c2.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-4/o2.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-4/c3.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-4/o3.PNG)
+## Question - 5<br>
+Accuracy of CCN is much greater than LSTM.
 ## Question - 6
 ### Import Libraries<br>
 numpy - to perform operations on large and multi-dimensional arrays.<br>
@@ -172,3 +178,6 @@ Do onehot encoding to change the target variable to categorical variable.<br>
 ### Create LSTM model
 ### Fit the model
 ### Print Accuracy
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-6/3b.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-6/3c.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-6/6a.PNG)
