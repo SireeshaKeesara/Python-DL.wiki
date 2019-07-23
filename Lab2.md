@@ -30,10 +30,32 @@
  * Evaluate the model.
  * Plot the loss and graph in TensorBoard.
  * Change the hyper parameters and see how performance changes.
- 
-## Source code
-
+## Source code Using KerasRegressor
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/1.source.png)
 ## Output
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/1.o.PNG)
+## Source code without KerasRegressor
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/1.1.source.PNG)
+## Output
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/1.1.o.PNG)
+## Changing hyper parameter learning rate from 0.3 to 0.7
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/1.1.lr.PNG)
+## Changing hyper parameter batch size from 32 to 56
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/1.1.bs.source.PNG)
+## Output
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/1.1bs.PNG)
+## Changing hyper parameter optimizer to sgd.
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/1.1.optimizer.PNG)
+## Changing hyper parameter activation function to tanh.
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/1.1.activation.PNG)
+## TensorBoard Visualizations
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/tb1.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/tb1.loss.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/tb1.mae.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/tb1.graph.PNG)
 
 ## Logistic Regression
  * Read the CSV file.
@@ -47,7 +69,15 @@
  * Plot the loss and graph in TensorBoard.
  * Change the hyper parameters and see how performance changes.
 ## Source code
-
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/2.source.png)
 ## Output
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/2.o.PNG)
+## TensorBoard Visualizations
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/tb2.PNG)
 
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/tb2.acc.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/tb2.loss.PNG)
+
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/tb2.graph.PNG)
  
