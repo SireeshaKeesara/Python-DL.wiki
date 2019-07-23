@@ -129,6 +129,10 @@ Fit the model for 16 epochs(number of times), batch_size(number of datapoints ta
 ### Find Accuracy of the model:<br>
 Find the accuracy using model.evaluate()<br>
 ## Question - 4
-### 
+### Repeat steps from question - 3 until model training
+### LSTM Model training:<br>
+Create a Sequential model in which sequential model can add several layers to the model.<br>
+Add LSTM Layer.<br>
+Add several layers like Embedding with and SpatialDropout1D.<br>
 ## Question - 5
 ## Question - 6
