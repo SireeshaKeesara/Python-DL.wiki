@@ -81,3 +81,54 @@
 
 ![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/tb2.graph.PNG)
  
+## Question - 3
+### Import libraries:<br>
+pandas library - which is mainly used for data manipulation and analysis.<br>
+sklearn library - helps us to implement machine learning techniques.<br>
+keras library - consists of functions and programs related to neural network.<br>
+re library - operations related to regular expression.<br>
+### Read Dataset:<br>
+Reading csv file using pandas library.<br>
+Pass filename and encoding (encoding which is used for UTF while reading/writing example: 'utf-8') as parameter.<br>
+### View Dataset: <br>
+.head and .info displays the dataset and information about the dataset respectively.<br>
+### Drop unecessary columns:<br>
+Unecessary columns are dropped using .drop of method.<br>
+Pass list of column names to be dropped, index (0 to drop from index or 1 to drop from columns), inplace (true, for doing operation inplace or else return none).<br>
+### Check drop action: <br>
+Check whether the unecessary features are dropped from the dataframe y viewing the dataset again.<br>
+### Data Pre-processing:<br>
+Use .strip to remove empty charecter from both the sides.<br>
+Use .lower function to change all the string to lower case.<br>
+### Count categories: <br>
+Use .value_counts function to count number of datapoints in each of the classes.<br>
+### Tokenization:<br>
+Tokenization chops the string into pieces called tokens.<br>
+For example: input : "Hi python, this is my last assignment" output : ["hi","python","this","is","my","last","assignment"]<br>
+Create tokenizer model with 1500 as num_word and split the string by the charecter ' '.<br>
+fit on the dataset.<br>
+make the texts to sequences.<br>
+### Change the sequence to 2D Numpy array:<br>
+Use pad_sequences from keras to change the sequence to 2D Numpy array.<br>
+### Make categorical variable:<br>
+Create a LabelEncoder model.<br>
+Use fit_transform to fit the categorical feature 'spam_or_ham to chenge it to categorical variable.<br>
+LabelEncoder makes the classes from 0 to total class-1<br>
+### Split Dataset:<br>
+Use train_test_split() function to split the into four that is to categorical feature for train and test (Y_train and Y_test) and othe features (dependent features) for train and test (X_train and X_test).<br>
+Make test size to 33%.<br>
+Use random state to randomize the datapoints<br>
+Print the shape of the splitted datapoints<br>
+### CNN Model training:<br>
+Create a Sequential model where sequential model where sequential model is adding to several layers to the model.<br>
+Add several layers like Embedding, Conv1D with MaxPooling1D and SpatialDropout1D<br>
+At last flatten the fit.<br>
+### Fit model:<br>
+Fit the trained model on the splitted dataset<br>
+Fit the model for 16 epochs(number of times), batch_size(number of datapoints taken for each step of fitting), validation_data for doing validation.<br>
+### Find Accuracy of the model:<br>
+Find the accuracy using model.evaluate()<br>
+## Question - 4
+### 
+## Question - 5
+## Question - 6
