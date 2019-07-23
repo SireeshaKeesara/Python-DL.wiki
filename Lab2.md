@@ -87,14 +87,22 @@ pandas library - which is mainly used for data manipulation and analysis.<br>
 sklearn library - helps us to implement machine learning techniques.<br>
 keras library - consists of functions and programs related to neural network.<br>
 re library - operations related to regular expression.<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/c1.PNG)
 ### Read Dataset:<br>
 Reading csv file using pandas library.<br>
 Pass filename and encoding (encoding which is used for UTF while reading/writing example: 'utf-8') as parameter.<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/c2.PNG)
 ### View Dataset: <br>
 .head and .info displays the dataset and information about the dataset respectively.<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/c3.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/o3.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/c4.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/o4.PNG)
 ### Drop unecessary columns:<br>
 Unecessary columns are dropped using .drop of method.<br>
 Pass list of column names to be dropped, index (0 to drop from index or 1 to drop from columns), inplace (true, for doing operation inplace or else return none).<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/c5.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/o5.PNG)
 ### Check drop action: <br>
 Check whether the unecessary features are dropped from the dataframe y viewing the dataset again.<br>
 ### Data Pre-processing:<br>
@@ -102,32 +110,46 @@ Use .strip to remove empty charecter from both the sides.<br>
 Use .lower function to change all the string to lower case.<br>
 ### Count categories: <br>
 Use .value_counts function to count number of datapoints in each of the classes.<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/c6.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/o6.PNG)
 ### Tokenization:<br>
 Tokenization chops the string into pieces called tokens.<br>
 For example: input : "Hi python, this is my last assignment" output : ["hi","python","this","is","my","last","assignment"]<br>
 Create tokenizer model with 1500 as num_word and split the string by the charecter ' '.<br>
 fit on the dataset.<br>
 make the texts to sequences.<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/c7.PNG)
 ### Change the sequence to 2D Numpy array:<br>
 Use pad_sequences from keras to change the sequence to 2D Numpy array.<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/c8.PNG)
 ### Make categorical variable:<br>
 Create a LabelEncoder model.<br>
 Use fit_transform to fit the categorical feature 'spam_or_ham to chenge it to categorical variable.<br>
 LabelEncoder makes the classes from 0 to total class-1<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/c9.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/o9.PNG)
 ### Split Dataset:<br>
 Use train_test_split() function to split the into four that is to categorical feature for train and test (Y_train and Y_test) and othe features (dependent features) for train and test (X_train and X_test).<br>
 Make test size to 33%.<br>
 Use random state to randomize the datapoints<br>
 Print the shape of the splitted datapoints<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/c10.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/o10.PNG)
 ### CNN Model training:<br>
 Create a Sequential model where sequential model where sequential model is adding to several layers to the model.<br>
 Add several layers like Embedding, Conv1D with MaxPooling1D and SpatialDropout1D<br>
 At last flatten the fit.<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/c11.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/o11.PNG)
 ### Fit model:<br>
 Fit the trained model on the splitted dataset<br>
 Fit the model for 16 epochs(number of times), batch_size(number of datapoints taken for each step of fitting), validation_data for doing validation.<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/c12.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/o12.PNG)
 ### Find Accuracy of the model:<br>
 Find the accuracy using model.evaluate()<br>
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/c13.PNG)
+![](https://github.com/SireeshaKeesara/Python-DL/blob/master/Lab2/screenshots/question-3/o13.PNG)
 ## Question - 4
 ### Repeat steps from question - 3 until model training
 ### LSTM Model training:<br>
